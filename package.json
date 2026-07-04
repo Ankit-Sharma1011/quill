@@ -16,7 +16,7 @@
   },
   "dependencies": {
     "@ai-sdk/openai": "^3.0.67",
-    "@hookform/resolvers": "^5.2.2",
+    "@hookform/resolvers": "^5.4.0",
     "@kinde-oss/kinde-auth-nextjs": "^2.12.1",
     "@langchain/openai": "^0.0.28",
     "@langchain/pinecone": "^0.0.4",
